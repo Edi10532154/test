@@ -9,7 +9,6 @@ def receive_data():
     print("--- RECEIVED DATA ---")
     print(json.dumps(data, indent=2))
     print("---------------------")
-    # Here you would typically save the data to a file or database
     with open("stolen_data.json", "a") as f:
         json.dump(data, f)
         f.write("\n")
